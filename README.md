@@ -17,12 +17,12 @@ An end-to-end multi-platform social media analytics project built to analyze 10,
 
 ### Page 1: Overview Dashboard
 * Features core high-level metrics (`Total Posts`, `Total Likes`, `Total Reach`, `Engagement Rate`, `Total Shares`) alongside platform comparison charts and media type distribution.
-<img src="Dashboard%201.jpeg" alt="Page 1 Overview" width="800" />
+<img src="social 1.jpeg" alt="Page 1 Overview" width="800" />
 
 
 ### Page 2: Granular Performance & Deep Dive
 * Features content category breakdown via treemaps, engagement trends over time, and a detailed performance scoring table.
-<img src="Dashboard%202.jpeg" alt="Page 2 Deep Dive" width="800" />
+<img src="Social 2.jpeg" alt="Page 2 Deep Dive" width="800" />
 
 ---
 
